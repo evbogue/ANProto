@@ -12,7 +12,7 @@ Status: planned; this documentation update does not complete implementation or a
 
 ANProto authenticates statements and authorship. It does not itself guarantee distribution, storage availability, unique human identity, audience attention, or enduring fame. This is a small maintenance task; it does not block the interactive embed unless a concrete verification defect is found.
 
-- [ ] Inspect the current mission, sandbox, README, and protocol examples. Explain the path in plain language: ANProto authenticates the contribution; AndFS identifies/verifies media bytes; Wiredove supplies publishing/conversation; evbogue.com supplies Ev’s personal home; Fame records observations.
+- [ ] Inspect the current mission, sandbox, README, and protocol examples. Explain the path in plain language: ANProto authenticates the contribution; AndFS identifies/verifies media bytes; Wiredove supplies publishing/conversation; and evbogue.com supplies Ev’s personal home.
 - [ ] Reconcile the old `ROADMAP.md` with today’s repository ownership. Label historical app/APDS/mobile feature lists as historical or move them into a clearly identified archive; link current work to the responsible projects. Do not mark features complete without source evidence.
 - [ ] Keep the sandbox local-only. Examples use disposable identities and must not solicit Ev’s secret key, publish automatically, or promise permanent content availability.
 - [ ] If the embed or adapter exposes a genuine authentication mismatch, capture a small valid/invalid signed fixture and a focused bug before changing code. Preserve existing signed formats and exact content bytes.
@@ -25,4 +25,4 @@ ANProto authenticates statements and authorship. It does not itself guarantee di
 
 ## Coordination
 
-`../wiredove/SHARED_UI_WORK_ORDER.md` owns the shared interactive runtime; `../andfs/WORK_ORDER.md` owns byte compatibility; `../anproto-fame/WORK_ORDER.md` owns the research method. These are local workspace references, not runtime imports.
+`../wiredove/SHARED_UI_WORK_ORDER.md` owns the shared interactive runtime. `../andfs/WORK_ORDER.md` owns byte compatibility.
