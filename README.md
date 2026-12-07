@@ -61,14 +61,14 @@ MIT
 ### Updating bundled dependencies
 
 APDS and ANProto App bundle the record API from `lib/record.js`, and ANProto
-App and ANBot bundle the AndFS core. Consumers declare full source commits and
-file mappings in their root `vendor-pins.json`. With the source repositories
+App and the APDS CLI bundle the AndFS core. Consumers declare full source commits and
+file mappings in their `vendor-pins.json`. With the source repositories
 checked out alongside the consumer, run these commands from the ANProto checkout:
 
 ```sh
 node scripts/vendor.mjs check ../ANapp/vendor-pins.json
 node scripts/vendor.mjs check ../apds/vendor-pins.json
-node scripts/vendor.mjs check ../anbot/vendor-pins.json
+node scripts/vendor.mjs check ../apds/cli/vendor-pins.json
 ```
 
 To bump a dependency, edit its revision in the consumer's manifest and run the
