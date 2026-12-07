@@ -73,5 +73,5 @@ node scripts/vendor.mjs check ../apds/cli/vendor-pins.json
 
 To bump a dependency, edit its revision in the consumer's manifest and run the
 same command with `update`. Review the changed files and run the consumer's
-checks before committing. For ANProto App, also run
-`npm --prefix ../ANapp/shared run build:embed`.
+checks before committing. For ANProto App, also build the current frontend with
+`npm --prefix ../ANapp/anproto-app run build`.
