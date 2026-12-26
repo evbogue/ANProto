@@ -1,6 +1,6 @@
 # Working on anproto
 
-Read `WORK_ORDER.md` and the current README before changing this project. Preserve original signed records and distinguish implemented behavior from planned work.
+Read the current README before changing this project. Preserve original signed records and distinguish implemented behavior from planned work.
 
 ## Git synchronization — standing instruction
 
