@@ -1,5 +1,7 @@
 # Working on anproto
 
+The old website here (`serve.js` and its pages and demos) is no longer in use. The protocol library (`an.js`, `lib/`) and `scripts/vendor.mjs` are. Do not port, deploy or extend the website unless Ev asks.
+
 Read the current README before changing this project. Preserve original signed records and distinguish implemented behavior from planned work.
 
 ## Git synchronization — standing instruction

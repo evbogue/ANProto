@@ -2,6 +2,12 @@
 
 # ANProto
 
+> **The website in this repository is no longer in use.** That covers `serve.js`,
+> `try_app.js`, `media_app.js` and the other page and demo files.
+> [anproto.com](https://anproto.com) now runs
+> [ANProto App](https://anproto.com/#git/KVK0yrjwSZEeGtWjBKXw-nqnbv0jP95DzDr2u24l9Uo).
+> The protocol library (`an.js` and `lib/`) is still in use.
+
 the **A**uthenticated and **N**on-networked protocol or **AN**other protocol
 
 ed25519 keypairs sign timestamp + hash in base64
@@ -15,7 +21,7 @@ ed25519 keypairs sign timestamp + hash in base64
 + [Rust implementation](https://github.com/vic/anproto-rs/) [by Vic]
 + [Python implementation](https://github.com/macauleyjustin/ANproto-Python) [by Justin]
   
-try it at [anproto.com/try](https://anproto.com/try), test [AndFS v1 audio/video media](https://anproto.com/media), or use a client such as [wiredove](https://wiredove.net/)
+try it at [anproto.com](https://anproto.com/) or [wiredove.net](https://wiredove.net/)
 
 ***
 
