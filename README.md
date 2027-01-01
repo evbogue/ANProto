@@ -75,3 +75,18 @@ To bump a dependency, edit its revision in the consumer's manifest and run the
 same command with `update`. Review the changed files and run the consumer's
 checks before committing. For ANProto App, also build the current frontend with
 `npm --prefix ../ANapp/anproto-app run build`.
+
+## Get the source
+
+Clone the signed source history with Git:
+
+```sh
+git clone https://anproto.com/git/9llnoSABm4VzDAYbxiZea6H7c3JtIGZRadKeI-ExfwY.git anproto
+```
+
+With a local APDS relay and the `git-remote-anproto` helper from [APDS](https://anproto.com/#git/ED1ltVKDC7TuRI-AW32V24gOIWuQ8_gVEa_KHHe3Jsg),
+clone, pull and push directly between ANProto peers:
+
+```sh
+git clone anproto://9llnoSABm4VzDAYbxiZea6H7c3JtIGZRadKeI-ExfwY anproto
+```
